@@ -6,7 +6,7 @@ public class Main {
 //        byte a = 10;
 //        byte currA = a;
 
-        int a = 10;
+        int a = -10;
         int currA = a;
 
 
@@ -15,8 +15,18 @@ public class Main {
                 currA = a;
                 a++;
             }
+            System.out.println("MAX = " + (currA) + " MIN = " + (a));
         }
-        System.out.println("MAX = " + (currA) + " MIN = " + (a));
+
+        if (a < 0) {
+            while (a < 0) {
+                currA = a;
+                a--;
+            }
+            System.out.println("MAX = " + (a) + " MIN = " + (currA));
+        }
+
+
 
     }
 
